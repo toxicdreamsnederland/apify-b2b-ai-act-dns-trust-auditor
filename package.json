@@ -1,0 +1,14 @@
+{
+  "name": "b2b-ai-act-dns-trust-auditor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Pay-Per-Event EU AI Act Art. 50, Withdrawal & DNS Email Trust Auditor Actor.",
+  "main": "src/main.mjs",
+  "scripts": {
+    "start": "node src/main.mjs",
+    "test": "node tests/run_10_cases.mjs"
+  },
+  "dependencies": {
+    "apify": "^3.4.0"
+  }
+}
