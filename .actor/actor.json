@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "b2b-ai-act-dns-trust-auditor",
+  "title": "EU AI Act Art. 50, Withdrawal & DNS Email Trust Auditor (MCP Ready)",
+  "description": "Scans public B2B websites for EU AI Act (2024/1689) Art. 50 disclosure signals, Directive (EU) 2023/2673 withdrawal links, cookie gates, and DNS MX/SPF/DMARC records.",
+  "version": "1.0",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 512,
+  "meta": {
+    "templateId": "js-crawlee-empty",
+    "generatedBy": "SuperOS-Apify-Factory"
+  },
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
