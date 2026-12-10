@@ -1,0 +1,63 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "required": [
+      "domain",
+      "url",
+      "httpStatus",
+      "trustScore",
+      "methodology",
+      "hasCookieConsent",
+      "hasPrivacyPolicy",
+      "hasWithdrawalSignal",
+      "aiChatbotDetected",
+      "aiArt50Disclosure",
+      "dnsMx",
+      "dnsSpf",
+      "dnsDmarc",
+      "gaps",
+      "auditedAt"
+    ],
+    "properties": {
+      "domain": { "type": "string", "title": "Apex Domain" },
+      "url": { "type": "string", "title": "Audited URL" },
+      "httpStatus": { "type": "integer", "title": "HTTP Status" },
+      "trustScore": { "type": "integer", "title": "Technical Indicator Score (0-100)" },
+      "methodology": { "type": "string", "title": "Signal Classification Methodology" },
+      "hasCookieConsent": { "type": "boolean", "title": "Cookie Gate Indicator" },
+      "hasPrivacyPolicy": { "type": "boolean", "title": "Privacy Link Indicator" },
+      "hasWithdrawalSignal": { "type": "boolean", "title": "EU Withdrawal Link Indicator" },
+      "aiChatbotDetected": { "type": "boolean", "title": "Interactive AI Widget Indicator" },
+      "aiArt50Disclosure": { "type": "boolean", "title": "AI Transparency Indicator" },
+      "dnsMx": { "type": "boolean", "title": "DNS MX Present" },
+      "dnsSpf": { "type": "boolean", "title": "DNS SPF Present" },
+      "dnsDmarc": { "type": "boolean", "title": "DNS DMARC Present" },
+      "gaps": { "type": "array", "title": "Technical Compliance & Trust Indicators", "items": { "type": "string" } },
+      "error": { "type": ["string", "null"], "title": "Error" },
+      "auditedAt": { "type": "string", "title": "UTC Timestamp" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "B2B Trust & Compliance Signals",
+      "transformation": {
+        "fields": ["domain", "url", "httpStatus", "trustScore", "methodology", "hasCookieConsent", "hasPrivacyPolicy", "hasWithdrawalSignal", "aiChatbotDetected", "aiArt50Disclosure", "dnsMx", "dnsSpf", "dnsDmarc", "gaps"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": { "label": "Domain", "format": "text" },
+          "url": { "label": "URL", "format": "link" },
+          "httpStatus": { "label": "HTTP", "format": "number" },
+          "trustScore": { "label": "Score", "format": "number" },
+          "hasPrivacyPolicy": { "label": "Privacy", "format": "boolean" },
+          "aiChatbotDetected": { "label": "AI Widget", "format": "boolean" },
+          "dnsMx": { "label": "MX", "format": "boolean" },
+          "dnsSpf": { "label": "SPF", "format": "boolean" },
+          "dnsDmarc": { "label": "DMARC", "format": "boolean" }
+        }
+      }
+    }
+  }
+}
