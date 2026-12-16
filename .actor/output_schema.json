@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EU AI Act Art. 50 & B2B DNS Trust Results",
+  "description": "Structured EU AI Act transparency and SPF/DMARC/TLS trust dataset items.",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Audit Results Dataset",
+      "description": "Structured EU AI Act transparency and SPF/DMARC/TLS trust dataset items.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
